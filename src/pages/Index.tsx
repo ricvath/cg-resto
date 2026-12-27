@@ -6,7 +6,7 @@ import Map from "@/components/Map";
 import { useNavigate } from "react-router-dom";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { JulbordHomePromotion } from "@/components/JulbordPromotion";
+import { NewYearsEvePromotion } from "@/components/NewYearsEvePromotion";
 
 const Index = () => {
   const navigate = useNavigate();
@@ -112,7 +112,7 @@ const Index = () => {
       <SiteHeader />
       <div className="flex min-h-svh flex-col">
         <Hero language={language} />
-        <JulbordHomePromotion />
+        <NewYearsEvePromotion />
       </div>
 
       {/* Floating CTA Button */}

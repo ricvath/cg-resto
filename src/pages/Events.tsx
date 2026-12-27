@@ -2,6 +2,7 @@ import { CalendarDays, Clock3, Music2 } from "lucide-react";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { JulbordEventPromotion } from "@/components/JulbordPromotion";
+import { NewYearsEvePromotion } from "@/components/NewYearsEvePromotion";
 
 const Events = () => {
   const { language } = useLanguage();
@@ -12,6 +13,7 @@ const Events = () => {
       <h1 className="font-myanmar mb-0 text-[36px] uppercase leading-none md:text-[46px]">{language === "en" ? "Events" : "Eventos"}</h1>
     </header>
     <main className="mx-auto max-w-[1024px] px-4 py-12 md:py-20">
+      <NewYearsEvePromotion showPoster />
       <JulbordEventPromotion />
       <article className="relative mx-auto mt-12 max-w-md overflow-hidden bg-[url('https://cg.diff.hu/wp-content/themes/cortesgarden/img/event-bg.jpg')] bg-cover bg-center p-6 text-center">
         <div className="absolute left-1/2 top-0 -translate-x-1/2 bg-[#e9e1d2] px-3 py-1 text-2xl font-bold text-[#635b4f]">05/11</div>
